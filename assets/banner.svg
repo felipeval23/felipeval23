@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Felipe Burbano, Backend and Integration Engineer">
+  <rect width="1200" height="320" rx="16" fill="#0f1b2d"/>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="122" font-size="60" font-weight="700" fill="#ffffff">Felipe Burbano</text>
+    <text x="64" y="172" font-size="28" fill="#f2b84b">Backend &amp; Integration Engineer</text>
+    <text x="64" y="222" font-size="21" fill="#b9c6d8">Java, Spring Boot, Apache Camel, AWS, AI agents</text>
+    <text x="64" y="256" font-size="21" fill="#b9c6d8">Pasto, Colombia. Open to relocation to Germany and Europe</text>
+  </g>
+  <g fill="none" stroke="#3d5675" stroke-width="2.5">
+    <path d="M850 80H905Q925 80 925 100V140Q925 160 945 160H965"/>
+    <path d="M850 160H965"/>
+    <path d="M850 240H905Q925 240 925 220V180Q925 160 945 160"/>
+    <path d="M1045 160H1080"/>
+  </g>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" text-anchor="middle">
+    <g fill="#182a43" stroke="#3d5675" stroke-width="1.5">
+      <rect x="760" y="58" width="90" height="44" rx="8"/><rect x="760" y="138" width="90" height="44" rx="8"/><rect x="760" y="218" width="90" height="44" rx="8"/>
+      <rect x="1080" y="138" width="80" height="44" rx="8"/>
+    </g>
+    <rect x="965" y="130" width="80" height="60" rx="10" fill="#f2b84b"/>
+    <g fill="#dbe4ef"><text x="805" y="86">EDI</text><text x="805" y="166">cXML</text><text x="805" y="246">JSON</text><text x="1120" y="166">ERP</text></g>
+    <text x="1005" y="166" fill="#0f1b2d" font-weight="700">route</text>
+  </g>
+</svg>
